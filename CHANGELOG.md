@@ -1,4 +1,7 @@
 # CHANGELOG
+## v1.4.2 - 2026-12-09
++ [Changed] Updated the API server address. Please upgrade to this version, as previous versions are no longer available
+
 ## v1.4.1 - 2026-11-18
 + [Changed] Fixed macOS build issues
 + [Changed] Fixed several known bugs
