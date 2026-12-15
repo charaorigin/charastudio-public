@@ -1,103 +1,103 @@
 {
   "app_name": "CharaStudio",
   "versions": {
-    "1.4.2": {
-      "release_time": "2026-12-09T03:02:16Z",
+    "1.4.3": {
+      "release_time": "2026-12-15T10:39:55Z",
       "downloads": [
         {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "linux",
           "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-linux-amd64",
-          "size": 47150816,
-          "checksum": "6075a7ed5e357470db75b95d9cdcc48832886a3c0a3c3661ef9a0ff91b03e80f",
-          "time": "2026-12-09T02:55:16Z",
+          "filename": "CharaStudio-1.4.3-linux-amd64",
+          "size": 47167200,
+          "checksum": "ac1b46bb70df7e55c51755b303c8868663ff4321ee7fbd0db8f59b51bc5c5b2f",
+          "time": "2026-12-15T10:29:41Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-linux-amd64"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-linux-amd64"
           ]
         },
         {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "linux",
           "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-linux-amd64.AppImage",
-          "size": 29353152,
-          "checksum": "289f801ae5090cb3ac48b57a95a9c80431f419e748b3b8f2e27d80f06baf7ccf",
-          "time": "2026-12-09T02:55:16Z",
+          "filename": "CharaStudio-1.4.3-linux-amd64.AppImage",
+          "size": 29349056,
+          "checksum": "b05d8031ab6eb80740f9def065154ed454ec903545fd79eec5ece55c4f76716c",
+          "time": "2026-12-15T10:29:41Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-linux-amd64.AppImage"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-linux-amd64.AppImage"
           ]
         },
         {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "macos",
           "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-macos-amd64.app",
-          "size": 48272384,
-          "checksum": "f7e7998f72bcf19366447a4e6e7f5e9de2a1260f16777a06240efa67f4c5501b",
-          "time": "2026-12-09T02:55:55Z",
+          "filename": "CharaStudio-1.4.3-macos-amd64.app",
+          "size": 48288768,
+          "checksum": "0caf2be6790ef95a5160835c83de9fa4ba4384bd60e257157583bd0383e88160",
+          "time": "2026-12-15T10:31:34Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-macos-amd64.app"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-macos-amd64.app"
           ]
         },
         {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "macos",
           "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-macos-amd64.dmg",
-          "size": 48586383,
-          "checksum": "174b8cdc8a7f6bef75a5d86fe13f4b45b117022fbc4d4e1e40d661ac7206e443",
-          "time": "2026-12-09T02:55:55Z",
+          "filename": "CharaStudio-1.4.3-macos-amd64.dmg",
+          "size": 48602767,
+          "checksum": "577007fa933bf4df7a7da03ba67bcd13aa9bf0f6aeef390b9ed4ea48eab3a3ad",
+          "time": "2026-12-15T10:31:34Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-macos-amd64.dmg"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-macos-amd64.dmg"
           ]
         },
         {
-          "version": "1.4.2",
-          "platform": "macos",
-          "arch": "arm64",
-          "filename": "CharaStudio-1.4.2-macos-arm64.app",
-          "size": 47017472,
-          "checksum": "ad3e80d8b4ee9f7382b5d3b9935f1b3cb3c0d1989f35bad15b4f51aa43294b85",
-          "time": "2026-12-09T02:53:43Z",
-          "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-macos-arm64.app"
-          ]
-        },
-        {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "macos",
           "arch": "arm64",
-          "filename": "CharaStudio-1.4.2-macos-arm64.dmg",
-          "size": 47283557,
-          "checksum": "3eb2c3748b26677b4cf89ae926d037705f6bb58deb100118e40bf78c74fbebed",
-          "time": "2026-12-09T02:53:43Z",
+          "filename": "CharaStudio-1.4.3-macos-arm64.app",
+          "size": 47033856,
+          "checksum": "f688a307890c3e4b80c0ca1ba980f22cecb3680037227a47eee4db4c1e8693b0",
+          "time": "2026-12-15T10:27:58Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-macos-arm64.dmg"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-macos-arm64.app"
           ]
         },
         {
-          "version": "1.4.2",
-          "platform": "windows",
-          "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-windows-amd64-setup.exe",
-          "size": 29140986,
-          "checksum": "43562abf6c597002c0ca049492085b575b1442e657addfe6c040dfab52c32d28",
-          "time": "2026-12-09T02:55:25Z",
+          "version": "1.4.3",
+          "platform": "macos",
+          "arch": "arm64",
+          "filename": "CharaStudio-1.4.3-macos-arm64.dmg",
+          "size": 47299941,
+          "checksum": "41c1c114fb6394df1b9b83c50e6586a63d491c14a40c4e72ad6e56544a23f1c0",
+          "time": "2026-12-15T10:27:58Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-windows-amd64-setup.exe"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-macos-arm64.dmg"
           ]
         },
         {
-          "version": "1.4.2",
+          "version": "1.4.3",
           "platform": "windows",
           "arch": "amd64",
-          "filename": "CharaStudio-1.4.2-windows-amd64.exe",
-          "size": 47477760,
-          "checksum": "fc158d5e01bbffa717e52ae195d013d1eb878ae0080be7a1d1f2fadc6e8e519b",
-          "time": "2026-12-09T02:55:25Z",
+          "filename": "CharaStudio-1.4.3-windows-amd64-setup.exe",
+          "size": 29146397,
+          "checksum": "6075be46dd9e204e1453e81aa350749c5a3e7a5d213b1ce01048d97bad64a5a3",
+          "time": "2026-12-15T10:30:41Z",
           "download_urls": [
-            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.2/CharaStudio-1.4.2-windows-amd64.exe"
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-windows-amd64-setup.exe"
+          ]
+        },
+        {
+          "version": "1.4.3",
+          "platform": "windows",
+          "arch": "amd64",
+          "filename": "CharaStudio-1.4.3-windows-amd64.exe",
+          "size": 47492608,
+          "checksum": "6b893f8df80b8924eb4ae9f644d3bfccf3e6ba95e0d6dc9fa2dd067e10806b66",
+          "time": "2026-12-15T10:30:41Z",
+          "download_urls": [
+            "https://github.com/charaorigin/charastudio-public/releases/download/v1.4.3/CharaStudio-1.4.3-windows-amd64.exe"
           ]
         }
       ],
@@ -109,8 +109,8 @@
       "force_update": false
     }
   },
-  "latest": "1.4.2",
-  "update_time": "2026-12-09T03:02:16Z",
+  "latest": "1.4.3",
+  "update_time": "2026-12-15T10:39:55Z",
   "update_check_urls": [
     "https://raw.githubusercontent.com/charaorigin/charastudio-public/main/versions.json"
   ]

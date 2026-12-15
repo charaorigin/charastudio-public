@@ -1,4 +1,9 @@
 # CHANGELOG
+## v1.4.3 - 2026-12-15
++ [Changed] Model billing is now priced in USD; model prices and usage costs are displayed in USD, while points use a fixed rate of 100 points = $1.00 USD and are used only for top-up and deduction bookkeeping
++ [Changed] Improved price and cost display: decimals scale with the amount to avoid display/charge mismatches caused by rounding, and models not yet synced to the new pricing schema show "—" temporarily
++ [Changed] Fixed several known bugs
+
 ## v1.4.2 - 2026-12-09
 + [Changed] Updated the API server address. Please upgrade to this version, as previous versions are no longer available
 
