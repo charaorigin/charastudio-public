@@ -1,4 +1,11 @@
 # CHANGELOG
+## v1.4.4 - 2026-12-28
++ [Added] **Visual novels**: Import a novel, generate scripts and storyboards by chapter, and manage character portraits and expressions.
++ [Added] **MCP setup**: Browse available tools and copy settings for Codex, Claude, and other clients.
++ [Added] In **Settings → File storage**, you can see how much space each module uses and move local files and the database to a new folder.
++ [Changed] **Light blue theme**: Updated colors and typography for clearer navigation and model lists in light and dark modes.
++ [Changed] **Update dialog**: Browse past releases and see Chinese release notes when the interface is set to Chinese.
+
 ## v1.4.3 - 2026-12-15
 + [Changed] Model billing is now priced in USD; model prices and usage costs are displayed in USD, while points use a fixed rate of 100 points = $1.00 USD and are used only for top-up and deduction bookkeeping
 + [Changed] Improved price and cost display: decimals scale with the amount to avoid display/charge mismatches caused by rounding, and models not yet synced to the new pricing schema show "—" temporarily
